@@ -1,0 +1,11 @@
+{
+  "id": "RegaliteRevert",
+  "name": "Regalite Revert (君王矿石回调)",
+  "author": "Xia",
+  "version": "1.0.0",
+  "description": "Reverts the v0.110.0 rework of the Regent-exclusive relic Regalite: whenever you create a card, gain 2 Block (instead of only the first card each turn for 4 Block). Also restores the reverted relic description in all 17 game languages. Standalone (no framework dependency).",
+  "has_dll": true,
+  "has_pck": true,
+  "affects_gameplay": true,
+  "min_game_version": "0.115.0"
+}

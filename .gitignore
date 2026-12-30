@@ -1,0 +1,6 @@
+.build_tools/
+bin/
+obj/
+pck_src/
+*.user
+*.suo

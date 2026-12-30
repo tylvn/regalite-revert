@@ -1,0 +1,53 @@
+{
+  "ara": {
+    "REGALITE.description": "كلما أنشأت بطاقة، اكسب [blue]{Block}[/blue] [gold]دفاع[/gold]."
+  },
+  "deu": {
+    "REGALITE.description": "Immer wenn du eine Karte erzeugst, erhalte [blue]{Block}[/blue] [gold]Block[/gold]."
+  },
+  "eng": {
+    "REGALITE.description": "Whenever you create a card, gain [blue]{Block}[/blue] [gold]Block[/gold]."
+  },
+  "esp": {
+    "REGALITE.description": "Al crear una carta, obtienes [blue]{Block}[/blue] de [gold]bloqueo[/gold]."
+  },
+  "fra": {
+    "REGALITE.description": "Lorsque vous créez une carte, gagnez [blue]{Block}[/blue] d'[gold]Armure[/gold]."
+  },
+  "ind": {
+    "REGALITE.description": "Setiap kali kamu membuat sebuah kartu, dapatkan [blue]{Block}[/blue] [gold]Blok[/gold]."
+  },
+  "ita": {
+    "REGALITE.description": "Ogni volta che crei una carta, ottieni [blue]{Block}[/blue] di [gold]Blocco[/gold]."
+  },
+  "jpn": {
+    "REGALITE.description": "カードを作成するたび、[blue]{Block}[/blue][gold]ブロック[/gold]を得る。"
+  },
+  "kor": {
+    "REGALITE.description": "카드를 생성할 때마다, [gold]방어도[/gold]를 [blue]{Block}[/blue] 얻습니다."
+  },
+  "pol": {
+    "REGALITE.description": "Kiedykolwiek stworzysz kartę, zyskaj [blue]{Block}[/blue] pkt. [gold]Bloku[/gold]."
+  },
+  "ptb": {
+    "REGALITE.description": "Sempre que você criar uma carta, receba [blue]{Block}[/blue] de [gold]Proteção[/gold]."
+  },
+  "rus": {
+    "REGALITE.description": "Дает [blue]{Block}[/blue] [gold]защиты[/gold], когда вы создаете карту."
+  },
+  "spa": {
+    "REGALITE.description": "Cuando crees una carta, gana [blue]{Block}[/blue] de [gold]Bloqueo[/gold]."
+  },
+  "tha": {
+    "REGALITE.description": "ทุกครั้งที่คุณสร้างการ์ด ได้รับ [blue]{Block}[/blue] [gold]บล็อก[/gold]"
+  },
+  "tur": {
+    "REGALITE.description": "Her kart oluşturduğunda [blue]{Block}[/blue] [gold]Blok[/gold] elde et."
+  },
+  "zhs": {
+    "REGALITE.description": "每当你生成一张牌时，获得[blue]{Block}[/blue]点[gold]格挡[/gold]。"
+  },
+  "zht": {
+    "REGALITE.description": "每當你創造一張牌時，獲得 [blue]{Block}[/blue] 點[gold]格擋[/gold]。"
+  }
+}
